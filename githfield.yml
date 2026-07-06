@@ -1,0 +1,10 @@
+# githfield.yml — links this repo's docs & backlog into githfield
+field:   news
+name:    KnitWeb News
+accent:  "#e08a5b"
+summary: The chemistry knowledge graph told as an evolving news story
+homepage: https://5mart.ml/news
+backlog:
+  labels: []
+  group_by: ""
+docs: []
