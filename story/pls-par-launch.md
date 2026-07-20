@@ -1,8 +1,8 @@
-# Two coins, one web: PLS and PAR open their faucets
+# Two coins, one web: pre-registration opens for PLS and PAR — engineers invited
 
-*DRAFT — publish only after the faucets are live at 5mart.ml and per the
-marketing constraints in Knitweb/pulse `docs/mica/` (factual tone, no
-investment framing, consistent with the future white papers).*
+*Published per the marketing constraints in Knitweb/pulse `docs/mica/`
+(factual tone, no investment framing, consistent with the future white
+papers).*
 
 The Pulse ledger launches two coins together, and neither was ever
 pre-mined: every unit that will ever exist is created by the protocol as a
@@ -21,14 +21,24 @@ is re-checked by peers against a tamper-evident digest — the raw camera
 frame never leaves the wearer's personal pod — and PAR mints, bounded by
 the PLS that funded the bounty.
 
-## The faucets
+## Pre-registration — and an open invitation to engineers
 
-Each coin opens with a faucet at **5mart.ml/pls** and **5mart.ml/par**:
-**150 granted places per country**, a fair first-in-first-out waitlist
-beyond that, one self-custody `pls1` address per person. The faucet stores
-no personal data — an address, a country code, a timestamp, nothing else.
-Faucet grants are reservations settled against real verified work: the
-no-premine rule holds even for launch marketing.
+This is a **pre-registration phase**: the launch faucets at
+**5mart.ml/pls** and **5mart.ml/par** open shortly with **150 granted
+places per country** per coin and a fair first-in-first-out waitlist beyond
+that — one self-custody `pls1` address per person, and no personal data
+stored: an address, a country code, a timestamp, nothing else. Faucet
+grants are reservations settled against real verified work: the no-premine
+rule holds even for launch marketing.
+
+**Engineers are invited now.** Everything is pure Python, reviewed and
+property-tested in the open — pick a lane and weave: spiders and the PoUW
+marketplace ([Knitweb/pulse](https://github.com/Knitweb/pulse)), the
+deterministic float kernel and Feynman path engine
+([Knitweb/vank](https://github.com/Knitweb/vank)), the AR capture engine
+([weave-core](https://github.com/Knitweb/weave-core)), or the chemistry
+loop that powers MOLGANG. Contributions earn their way like everything
+else here: verified work, rewarded by the protocol.
 
 ## Why your GPU, and why only 49%
 
